@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Muhammad Rosyid</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">portfolio</a>
+  <ul class="nav-links">
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="projects.html" class="active">Projects</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+  <div class="section-tag reveal">Portfolio</div>
+  <h2 class="section-title reveal">Project Terbaru</h2>
+
+  <div class="projects-grid">
+    <!-- Ganti href="#" dengan link GitHub atau demo project Anda -->
+    <a href="#" class="project-card reveal">
+      <div class="project-num">01 — 2026</div>
+      <div class="project-title">WhareHouse</div>
+      <div class="project-desc">Sistem pergudangan berbasis web untuk mengelola inventaris dan logistik secara efisien.</div>
+      <div class="project-tags">
+        <span class="tag">PHP Native</span>
+        <span class="tag">MySQL</span>
+        <span class="tag">CRUD</span>
+      </div>
+    </a>
+    <!-- Tambah project baru di sini -->
+  </div>
+</div>
+
+<footer>© 2026 Muhammad Rosyid — SMK Metland School Cibitung</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 100);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>

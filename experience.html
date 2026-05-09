@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experience — Muhammad Rosyid</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">portfolio</a>
+  <ul class="nav-links">
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="experience.html" class="active">Experience</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+  <div class="section-tag reveal">Pengalaman</div>
+  <h2 class="section-title reveal">Perjalanan Karir</h2>
+
+  <div class="timeline reveal">
+    <div class="timeline-item">
+      <div class="timeline-date">2023 — Sekarang</div>
+      <div class="timeline-role">Siswa PPLG</div>
+      <div class="timeline-company">SMK Metland School Cibitung</div>
+      <div class="timeline-desc">Mempelajari pengembangan perangkat lunak, web development, dan IT support. Aktif mengerjakan project sekolah berbasis web menggunakan PHP, MySQL, dan framework modern.</div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-date">2026 — Akan datang</div>
+      <div class="timeline-role">Calon Peserta PKL</div>
+      <div class="timeline-company">IT Support — Lokasi PKL</div>
+      <div class="timeline-desc">Mempersiapkan diri untuk menjalani Praktik Kerja Lapangan di bidang IT Support, siap membantu troubleshooting, instalasi sistem, dan pemeliharaan jaringan.</div>
+    </div>
+  </div>
+</div>
+
+<footer>© 2026 Muhammad Rosyid — SMK Metland School Cibitung</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 100);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>

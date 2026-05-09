@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Muhammad Rosyid</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">portfolio</a>
+  <ul class="nav-links">
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+  <div class="contact-wrap">
+    <div>
+      <div class="section-tag reveal">Kontak</div>
+      <div class="contact-big reveal">Jika membutuhkan partner<span>.</span></div>
+      <p class="contact-desc reveal">Jangan ragu untuk menghubungi saya jika membutuh kan IT Support.</p>
+      <a href="mailto:mhmmdrsdd054@gmail.com" class="btn btn-primary reveal">✉️ Kirim Email</a>
+    </div>
+
+    <div class="contact-links reveal">
+
+      <a href="mailto:mhmmdrsdd054@gmail.com" class="contact-link">
+        <div class="contact-link-icon">✉️</div>
+        <div>
+          <div style="color:#fff;margin-bottom:2px;font-size:0.75rem;">Email</div>
+          <div style="font-size:0.65rem;">mhmmdrsdd054@gmail.com</div>
+        </div>
+      </a>
+
+      <a href="https://wa.me/6285180866797?text=Halo%20Dzikry%2C%20saya%20ingin%20menghubungi%20kamu!" target="_blank" rel="noopener" class="contact-link">
+        <div class="contact-link-icon">📱</div>
+        <div>
+          <div style="color:#fff;margin-bottom:2px;font-size:0.75rem;">WhatsApp</div>
+          <div style="font-size:0.65rem;">+62 851-8086-6797</div>
+        </div>
+      </a>
+
+
+      <a href="https://instagram.com/_mhmmdrsdd5" target="_blank" rel="noopener" class="contact-link">
+        <div class="contact-link-icon">📸</div>
+        <div>
+          <div style="color:#fff;margin-bottom:2px;font-size:0.75rem;">Instagram</div>
+          <div style="font-size:0.65rem;">@_mhmmdrsdd5</div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</div>
+
+<footer>© 2026 Muhammad Rosyid — SMK Metland School Cibitung</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 100);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
